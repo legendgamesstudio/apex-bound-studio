@@ -1,5 +1,6 @@
 ##Admob
 google.com, pub-6164001457341180, DIRECT, f08c47fec0942fa0
+google.com, pub-3321443620948699, DIRECT, f08c47fec0942fa0
 
 ## Meta
 facebook.com, 1379123536033855, DIRECT, c3e20eee3f780d68
